@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Zeinab 🤍</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, #1f2933, #111827);
+  color: #f9fafb;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+h1 {
+  margin-top: 35px;
+  font-size: 2.4em;
+  color: #fef3c7;
+}
+
+.subtitle {
+  color: #e5e7eb;
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.dua {
+  font-style: italic;
+  color: #fde68a;
+  margin: 15px 20px;
+}
+
+.section {
+  background: rgba(255,255,255,0.08);
+  margin: 20px;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+button {
+  background: #fef3c7;
+  color: #111827;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+  width: 70%;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Swipe gallery */
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 15px;
+  padding: 10px;
+}
+
+.gallery img {
+  width: 260px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 18px;
+  scroll-snap-align: center;
+  flex-shrink: 0;
+}
+
+/* Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 18px;
+  animation: floatUp 7s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Zeinab 🤍</h1>
+<p class="subtitle">My Dua • My Naseeb • InshaAllah My Wife 💍</p>
+
+<p class="dua">
+“May Allah place barakah in your life, protect your heart,  
+and write us together in what is best. Ameen.”
+</p>
+
+<div class="section">
+<p>
+Distance teaches patience.  
+Love teaches sincerity.  
+And Islam teaches intention.  
+I don’t rush love — I make dua for it 🤍
+</p>
+</div>
+
+<!-- 📸 Swipe Photo Gallery -->
+<div class="section">
+<h3>Our Memories 📸</h3>
+<p style="font-size:0.9em;">Swipe left ➡️</p>
+
+<div class="gallery">
+  <img src="https://i.imgur.com/photo1.jpg">
+  <img src="https://i.imgur.com/photo2.jpg">
+  <img src="https://i.imgur.com/photo3.jpg">
+</div>
+</div>
+
+<!-- 🔐 Secret Message -->
+<div class="section">
+<h3>Secret Message 🔐</h3>
+<p>Password hint: your name 🤍</p>
+
+<input type="password" id="password" placeholder="Enter password">
+<br>
+<button onclick="unlock()">Unlock</button>
+
+<div id="secret" class="hidden">
+  <p style="margin-top:15px;">
+    Zeinab,  
+    I don’t love you loudly —  
+    I love you sincerely, patiently, and with dua.  
+    If Allah allows, I’ll choose you every day — halal, calm, forever.  
+    Happy Birthday 🤍💍
+  </p>
+</div>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function unlock() {
+  const pass = document.getElementById("password").value.toLowerCase();
+  if (pass === "zeinab") {
+    document.getElementById("secret").classList.remove("hidden");
+  } else {
+    alert("Wrong password 🤍");
+  }
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "🤍";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 400);
+</script>
+
+</body>
+  </html>
